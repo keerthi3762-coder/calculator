@@ -4,7 +4,6 @@ public class calculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Simple Calculator");
         System.out.print("Enter first number: ");
         double num1 = sc.nextDouble();
 
